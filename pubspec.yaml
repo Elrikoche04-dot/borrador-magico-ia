@@ -1,0 +1,19 @@
+name: borrador_magico_ia
+description: Borrador Mágico IA by Antonio Pastrana.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  http: ^1.2.2
+  share_plus: ^10.1.4
+  video_player: ^2.9.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/demo_video.mp4
